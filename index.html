@@ -125,6 +125,14 @@
   .bubble::after{content:""; position:absolute; right:18px; bottom:-10px; border:10px solid transparent;
     border-top-color:var(--cream); border-bottom:0}
 
+  .contact{position:relative; z-index:1; text-align:center; padding:4rem 6vw 11rem}
+  .contact .label{font-weight:700; letter-spacing:.3em; font-size:.8rem; color:var(--pink); text-transform:uppercase}
+  .contact h2{font-family:'Anton',sans-serif; font-weight:400; text-transform:uppercase; line-height:.95;
+    font-size:clamp(2.8rem,7vw,6rem); margin-top:.6rem; transform:skew(-8deg) rotate(-2deg);
+    text-shadow:5px 5px 0 var(--hot)}
+  .contact blockquote{margin:1.8rem auto 0; max-width:30ch; font-family:'Permanent Marker',cursive;
+    font-size:clamp(1.3rem,2.6vw,2rem); color:var(--gold); line-height:1.25; transform:rotate(1.5deg)}
+  .contact blockquote::before{content:"\201C"} .contact blockquote::after{content:"\201D"}
   .ticker{position:fixed; left:-5%; right:-5%; z-index:2; overflow:hidden; padding:.75rem 0}
   .ticker div{display:flex; width:max-content; animation:scroll 16s linear infinite}
   .ticker span{font-family:'Anton',sans-serif; font-size:1.6rem; text-transform:uppercase; padding:0 1.5rem; white-space:nowrap}
@@ -139,6 +147,7 @@
     .left,.right{justify-self:center; text-align:center}
     .stage{order:-1; justify-self:center}
     main{padding-bottom:4rem}
+    .contact{padding-bottom:3rem}
     .ticker{position:relative; left:auto; right:auto; bottom:auto; margin:0 -5%}
     .t1{margin-bottom:-.6rem}
     .t2{margin-bottom:2rem}
@@ -151,6 +160,7 @@
   }
   @media (max-height:760px) and (min-width:861px){
     main{padding-bottom:4rem}
+    .contact{padding-bottom:3rem}
     .ticker{position:relative; left:auto; right:auto; bottom:auto; margin:0 -5%}
     .t1{margin-bottom:-.6rem}
     .t2{margin-bottom:2rem}
@@ -184,6 +194,12 @@
       <p>Third arm services available.</p>
     </section>
   </main>
+
+  <section class="contact" id="contact">
+    <div class="label">Bookings &amp; inquiries</div>
+    <h2>Talk to Huey.</h2>
+    <blockquote>If they payin the fee, I&rsquo;m hangin from the chandelier</blockquote>
+  </section>
 
   <div class="ticker t1" aria-hidden="true"><div>
     <span>Deez nutz VIP</span><span>Shades mandatory</span><span>Dice Demon</span><span>Deez nutz VIP</span><span>Shirt optional</span>
