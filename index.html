@@ -135,6 +135,11 @@
   .contact blockquote{margin:1.8rem auto 0; max-width:30ch; font-family:'Permanent Marker',cursive;
     font-size:clamp(1.3rem,2.6vw,2rem); color:var(--gold); line-height:1.25; transform:rotate(1.5deg)}
   .contact blockquote::before{content:"\201C"} .contact blockquote::after{content:"\201D"}
+  .tag{right:-78px; top:62%; width:150px; background:var(--cream); color:var(--deep); border-radius:10px;
+    overflow:hidden; text-align:center; transform:rotate(8deg)}
+  .tag .hd{background:var(--hot); color:var(--cream); padding:6px 4px 5px; font-size:1.3rem; letter-spacing:.06em; line-height:1}
+  .tag .hd small{display:block; font-family:'Space Grotesk'; font-weight:700; font-size:.55rem; letter-spacing:.14em; margin-top:2px}
+  .tag .bd{font-family:'Permanent Marker',cursive; text-transform:none; font-size:1.15rem; padding:10px 6px 12px}
   .ticker{position:fixed; left:-5%; right:-5%; z-index:2; overflow:hidden; padding:.75rem 0}
   .ticker div{display:flex; width:max-content; animation:scroll 16s linear infinite}
   .ticker span{font-family:'Anton',sans-serif; font-size:1.6rem; text-transform:uppercase; padding:0 1.5rem; white-space:nowrap}
@@ -159,6 +164,7 @@
     .pass{left:-24px; width:110px} .pass b{font-size:2rem}
     .stamp{right:-16px; font-size:1.2rem}
     .bubble{left:-16px}
+    .tag{right:-18px; width:118px} .tag .hd{font-size:1.05rem} .tag .bd{font-size:.95rem}
   }
   @media (max-height:760px) and (min-width:861px){
     main{padding-bottom:4rem}
@@ -189,6 +195,7 @@
       <div class="sticker bubble">you can't afford this</div>
       <div class="sticker pass"><span>ALL ACCESS</span><b>VIP</b><span class="fine">Plus ones, twos and more available</span></div>
       <div class="sticker stamp">No refunds</div>
+      <div class="sticker tag"><div class="hd">Hello<small>MY PRONOUNS ARE</small></div><div class="bd">deez/doze/dem</div></div>
     </div>
 
     <section class="side right">
